@@ -28,4 +28,12 @@ keywords:
   - Brazil
 license: MIT
 version: "1.0.0"
-date-released: "2026-11-28"
+date-released: "2026-12-05"
+doi: "10.5281/zenodo.24862730"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24862730"
+    description: "Version DOI (v1.0.0)"
+  - type: doi
+    value: "10.5281/zenodo.24862729"
+    description: "Concept DOI (all versions)"

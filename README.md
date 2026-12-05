@@ -4,7 +4,7 @@
 
 [![Python 3.11+](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
-[![Paper: Under Review](https://img.shields.io/badge/paper-under%20review-orange.svg)](https://jmir.org/medical-informatics)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24862730.svg)](https://doi.org/10.5281/zenodo.24862730)
 
 ---
 
@@ -298,7 +298,7 @@ Designed to conform to the [FAIR data principles](https://doi.org/10.1038/sdata.
 
 | Principle | Implementation |
 |---|---|
-| **Findable** | Zenodo DOI minted from GitHub release `v1.0.0` (see `CITATION.cff`) |
+| **Findable** | Zenodo DOI [10.5281/zenodo.24862730](https://doi.org/10.5281/zenodo.24862730) (v1.0.0); concept DOI 10.5281/zenodo.24862729 (all versions) |
 | **Accessible** | MIT License; DATASUS source data publicly available at `ftp.datasus.gov.br` |
 | **Interoperable** | Apache Parquet; standard REST API; ICD-10 coding; schema documented in `src/data/transform.py` |
 | **Reusable** | All benchmark queries, evaluation scripts, and results included; generalizable to any ICD-defined clinical domain and any Brazilian state |
@@ -320,7 +320,7 @@ If you use SUS Data RAG in your research, please cite:
 }
 ```
 
-To cite the software and its Code Availability package, use the Zenodo DOI in [`CITATION.cff`](CITATION.cff).
+To cite the software and its Code Availability package (v1.0.0): Baena Neto R, Ribeiro D, Becerra Sablón VI. *SUS Data RAG: code-interpreter framework and Code Availability package* (v1.0.0). Zenodo; 2026. [doi:10.5281/zenodo.24862730](https://doi.org/10.5281/zenodo.24862730). See also [`CITATION.cff`](CITATION.cff).
 
 ---
 
