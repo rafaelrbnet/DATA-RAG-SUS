@@ -1,0 +1,38 @@
+{
+  "title": "SUS Data RAG: code-interpreter framework and Code Availability package",
+  "description": "Frozen Code Availability artifact for Local versus Cloud Large Language Models for Natural-Language-to-SQL Querying of Brazilian Public Health Data: The SUS Data RAG Code-Interpreter Framework (Health Information Science and Systems). Contains the full source code (ingestion, canonical schema, clinical enrichment, NL-to-SQL agent, API, evaluators), benchmark outputs, and, under artifact/, the reference evaluation sets (SP/RJ × 2022/2023), retained publication aggregates and vector figure generators with PDF outputs. Excludes raw DATASUS dumps, API keys and journal Online Resources (ESM).",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "license": "mit",
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "Baena Neto, Rafael",
+      "orcid": "0009-0005-2122-4665"
+    },
+    {
+      "name": "Ribeiro, Denise",
+      "orcid": "0000-0001-9365-4924"
+    },
+    {
+      "name": "Becerra Sablón, Vicente Idalberto",
+      "orcid": "0000-0003-3127-1906"
+    }
+  ],
+  "keywords": [
+    "DATASUS",
+    "text-to-SQL",
+    "retrieval-augmented generation",
+    "code availability",
+    "computational reproducibility",
+    "Brazil"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/rafaelrbnet/DATA-RAG-SUS",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ],
+  "language": "eng"
+}

@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+title: "SUS Data RAG: code-interpreter framework and Code Availability package"
+message: "If you use this software or its Code Availability package, please cite this Zenodo deposit."
+type: software
+authors:
+  - family-names: Baena Neto
+    given-names: Rafael
+    orcid: "https://orcid.org/0009-0005-2122-4665"
+  - family-names: Ribeiro
+    given-names: Denise
+    orcid: "https://orcid.org/0000-0001-9365-4924"
+  - family-names: Becerra Sablón
+    given-names: Vicente Idalberto
+    orcid: "https://orcid.org/0000-0003-3127-1906"
+abstract: >-
+  Frozen Code Availability artifact for the SUS Data RAG manuscript (HISS):
+  reference evaluation JSON for SP/RJ × 2022/2023, retained N=50 publication
+  aggregates, and vector figure generators with PDF outputs (under artifact/),
+  together with the full SUS Data RAG source code.
+  Excludes raw DATASUS dumps and journal Online Resources (ESM).
+repository-code: "https://github.com/rafaelrbnet/DATA-RAG-SUS"
+keywords:
+  - DATASUS
+  - text-to-SQL
+  - RAG
+  - code availability
+  - computational reproducibility
+  - Brazil
+license: MIT
+version: "1.0.0"
+date-released: "2026-11-28"

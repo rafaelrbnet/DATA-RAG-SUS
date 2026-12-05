@@ -1,0 +1,76 @@
+% Fig1.pdf — clear gaps between boxes; ~journal full-width
+\documentclass[border=5pt]{standalone}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,calc}
+\usepackage{times}
+
+\begin{document}
+\begin{tikzpicture}[
+  x=1mm, y=1mm,
+  font=\fontsize{8.5}{10}\selectfont\sffamily,
+  >=Latex,
+  box/.style={
+    draw=black!75,
+    line width=0.55pt,
+    rounded corners=1.1pt,
+    align=center,
+    minimum width=23mm,
+    minimum height=16.5mm,
+    inner xsep=1.2pt,
+    inner ysep=2.2pt,
+  },
+  stage/.style={box, fill=#1},
+  result/.style={box, fill=black!3, minimum width=23mm},
+  user/.style={
+    circle, draw=black!75, line width=0.55pt, fill=black!6,
+    minimum size=9mm, align=center,
+    font=\fontsize{8}{9.5}\selectfont\sffamily\bfseries
+  },
+  arr/.style={-{Latex[length=1.8mm]}, line width=0.55pt, draw=black!55},
+  soft/.style={-{Latex[length=1.6mm]}, line width=0.5pt, draw=black!50, densely dashed},
+]
+
+\definecolor{steel}{HTML}{D9E4F0}
+\definecolor{navy}{HTML}{1B3A5F}
+\definecolor{accent}{HTML}{2F6FAD}
+
+% Boxes 23 mm + gap ~11 mm → centers every 34 mm (visible arrow corridors)
+\node[user] (U)  at (9,23) {User};
+\node[stage=steel] (S1) at (28,23)
+  {\textbf{1.\ Ingestion}\\[2pt]{\fontsize{8}{9.5}\selectfont DATASUS FTP}\\[-0.5pt]{\fontsize{8}{9.5}\selectfont $\to$ Parquet}};
+\node[stage=steel] (S2) at (62,23)
+  {\textbf{2.\ Transform}\\[2pt]{\fontsize{8}{9.5}\selectfont 110-column}\\[-0.5pt]{\fontsize{8}{9.5}\selectfont schema}};
+\node[stage=steel] (S3) at (96,23)
+  {\textbf{3.\ Enrichment}\\[2pt]{\fontsize{8}{9.5}\selectfont AHEN v1.0.0}};
+\node[stage=navy, text=white] (S4) at (130,23)
+  {\textbf{4.\ DuckDB}\\[2pt]{\fontsize{8}{9.5}\selectfont In-memory}\\[-0.5pt]{\fontsize{8}{9.5}\selectfont analytics}};
+\node[stage=accent, text=white] (S5) at (164,23)
+  {\textbf{5.\ LLM agent}\\[2pt]{\fontsize{8}{9.5}\selectfont SQL +}\\[-0.5pt]{\fontsize{8}{9.5}\selectfont explanation}};
+\node[result] (R) at (197,23)
+  {\textbf{Result + SQL}\\[1.5pt]{\fontsize{8}{9.5}\selectfont (auditable)}};
+
+\draw[arr] (U) -- (S1);
+\draw[arr] (S1) -- (S2);
+\draw[arr] (S2) -- (S3);
+\draw[arr] (S3) -- (S4);
+\draw[arr] (S4) -- (S5);
+\draw[arr] (S5) -- (R);
+
+\node[
+  font=\fontsize{8.5}{10}\selectfont\sffamily,
+  text=black!80,
+  fill=white,
+  inner sep=2pt
+] at ($(S4.south east)!0.5!(S5.south west)+(0,-8)$) {SQL (SELECT only)};
+
+\node[
+  font=\fontsize{8.5}{10}\selectfont\sffamily,
+  text=black!80,
+  fill=white,
+  inner sep=2pt,
+  anchor=west
+] (NL) at (16,39) {Natural-language question};
+\draw[soft, accent] (NL.east) to[out=0, in=90] (S5.north);
+
+\end{tikzpicture}
+\end{document}

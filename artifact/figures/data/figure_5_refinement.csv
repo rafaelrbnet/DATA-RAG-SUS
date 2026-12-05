@@ -1,0 +1,7 @@
+condition,label,phase,ea_pct,marker_style,source
+A,A (Ollama zero-shot),after,13.8,filled,N=118 zero-shot baseline shown on refinement figure
+B,B (Ollama domain-eng.),before,73.4,open,manuscript N=118 original domain prompt
+B,B (Ollama domain-eng.),after,78.2,filled,manuscript N=118 after output-contract revision
+C,C (GPT-4o zero-shot),after,26.3,filled,N=118 zero-shot baseline shown on refinement figure
+D,D (GPT-4o domain-eng.),before,76.3,open,manuscript N=118 original domain prompt
+D,D (GPT-4o domain-eng.),after,87.0,filled,manuscript N=118 after output-contract revision

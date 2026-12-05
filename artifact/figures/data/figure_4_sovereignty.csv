@@ -1,0 +1,5 @@
+panel,n,condition,label,ea_pct,ci_low,ci_high,delta_pp,source
+N50,50,B,B — Ollama (local),68.7,54.2,79.2,,manuscript N=50; Online Resource 1
+N50,50,D,D — GPT-4o (cloud),70.0,56.2,80.9,1.3,manuscript N=50 sovereignty cost +1.3 pp
+N118,118,B,B — Ollama (local),73.4,65.1,80.8,,manuscript N=118; Wilson approx. from k=87/118
+N118,118,D,D — GPT-4o (cloud),76.3,67.8,83.0,2.9,manuscript N=118 sovereignty cost +2.9 pp; Wilson approx. from k=90/118

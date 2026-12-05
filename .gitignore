@@ -1,0 +1,50 @@
+# Ambiente
+.venv/
+venv/
+env/
+.env
+*.pyc
+__pycache__/
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Dados (não versionar Parquet/CSV/DuckDB do pipeline)
+data/raw/**/*.parquet
+data/raw/**/*.csv
+data/processed/**/*.parquet
+data/processed/*.duckdb
+data/enriched/**/*.parquet
+data/enriched/**/*.csv
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/enriched/.gitkeep
+!data/schemas/.gitkeep
+
+# Build / dist
+dist/
+build/
+*.egg-info/
+*.egg
+
+# Notebooks (opcional: manter só outputs limpos)
+# .ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Draft notes (personal notes / scraps — not versioned)
+draftnotes/*
+!draftnotes/.gitkeep
+
+# Logs
+*.log
+logs/

@@ -1,0 +1,13 @@
+condition,failure_type,count,source
+B,Wrong output shape,2,Online Resource 2 (Condition B taxonomy; aligned with main Fig. 3)
+B,Missing columns,4,Online Resource 2
+B,Wrong row count,2,Online Resource 2 (Missing HAVING/LIMIT mapped to row-count/shape contract)
+B,Extra columns,2,Online Resource 2
+B,Numeric near-miss,1,Online Resource 2
+B,Other structural,5,Online Resource 2
+D,Wrong output shape,4,Primary N=50 Condition D failure audit (15/50 failures; same taxonomy bins as Fig. 3)
+D,Missing columns,3,Primary N=50 Condition D failure audit
+D,Wrong row count,3,Primary N=50 Condition D failure audit
+D,Extra columns,2,Primary N=50 Condition D failure audit
+D,Numeric near-miss,1,Primary N=50 Condition D failure audit
+D,Other structural,2,Primary N=50 Condition D failure audit

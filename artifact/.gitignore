@@ -1,0 +1,15 @@
+# Local rebuild clutter (do not deposit)
+__pycache__/
+*.py[cod]
+.Python
+.venv/
+venv/
+.env
+.DS_Store
+Thumbs.db
+figures/_build_fig1/
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
